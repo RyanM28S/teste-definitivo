@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Teste Basico</h1>
+        <p>Apenas um teste basico</p>
+    </header>
+    <main>
+        <section>
+            <h2>Teste cadastro</h2>
+            <p> <strong>testo grande</strong> pra <em>encher linguica</em> testao chata pra enrolar e testar novas
+                praticas de programacao de <abbr title="HyperText Markup Language">HTML</abbr></p>
+        </section>
+        <section>
+            <h2> 1º Pergunta: Qual desses não é um console?</h2>
+            <form>
+                <input type="radio" value="Nintendo" id="p1a" name="pergunta 1">
+                <label for="p1a">Nintendo</label><br>
+                <input type="radio" value="Plastation" id="p1b" name="pergunta 1">
+                <label for="p1b">Plastation</label><br>
+                <input type="radio" value="Chinelo" id="p1c" name="pergunta 1">
+                <label for="p1c">Chinelo</label>
+            </form>
+        </section>
+        <section>
+            <h2> 2º Pergunta: O nome de quem esta programando isso é _______</h2>
+            <form>
+                <input type="text" id="p2" name="pergunta 2" placeholder="Digite sua resposta">
+            </form>
+        </section>
+        <section>
+            <h2> 3º Pergunta: Escreva uma senha forte</h2>
+            <form>
+                <input type="password" id="p3" name="pergunta 3" placeholder="Digite a senha">
+            </form>
+        </section>
+        <section>
+            <h2> 4º Pergunta: Quando o criador desse site nasceu</h2>
+            <form>
+                <input type="date" id="p4" name="pergunta4">
+            </form>
+        </section>
+        <section>
+            <h2> 5º Pergunta: Qual dessas é comida</h2>
+            <form>
+                <input type="checkbox" id="p5a" name="pergunta5" value="hamburguer">
+                <label for="p5a">hamburguer</label><br>
+                <input type="checkbox" id="p5b" name="pergunta5" value="arroz">
+                <label for="p5b">arroz</label><br>
+                <input type="checkbox" id="p5c" name="pergunta5" value="tijolo">
+                <label for="p5c">tijolo</label><br>
+                <input type="checkbox" id="p5d" name="pergunta5" value="raspa de parede">
+                <label for="p5d">raspa de parede</label><br>
+                <input type="checkbox" id="p5e" name="pergunta5" value="pipoca">
+                <label for="p5e">pipoca</label><br>
+
+            </form>
+        </section>
+        <section>
+            <h2> 6º Pergunta: Faça um upload de um arquivo qualquer</h2>
+            <form>
+                <input type="file" id="p6" name="pergunta6">
+            </form>
+        </section>
+        <section>
+            <h2>7º Pergunta: Qual desses é uma marca de salgadinho</h2>
+            <form>
+                <select name="pergunta7" id="p7">
+                    <option value="hider">hider</option>
+                    <option value="philco">philco</option>
+                    <option value="doritus">doritus</option>
+                    <option value="lacoste">lacoste</option>
+                </select>
+            </form>
+        </section>
+        <section>
+            <h2> 8º Pergunta: De qual marca é essa logo?</h2>
+            <figure>
+                <img src="images.png" alt="Uma logo nem um pouco obvia"><br>
+                <figcaption>Logo 1:Uma logo nem um pouco obivia</figcaption>
+                <input type="text" id="p8" name="pergunta8" placeholder="Digite a marca">
+            </figure>
+        </section>
+        <section>
+            <h2>Tabela de pontuações</h2>
+            <table border="5">
+                <thead>
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Comentario Sobre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>0-2</td>
+                        <td>...</td>
+                    </tr>
+                    <tr>
+                        <td>3-5</td>
+                        <td>bem engraçado</td>
+                    </tr>
+                    <tr>
+                        <td>6-7</td>
+                        <td>como?</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>O esperado</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">É isso.............</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <section>
+            <h2>Lista das respostas</h2>
+            <details>
+                <summary>Lista de respostas</summary>
+                <ol>
+                    <li>Chinelo</li>
+                    <li>Ryan</li>
+                    <li>FGJARGFAERIYVABODFHBVA</li>
+                    <li>28/08/2009</li>
+                    <li> hamburguer, arroz, pipoca</li>
+                    <li>qualquer</li>
+                    <li>doritus</li>
+                    <li>adidas</li>
+                </ol>
+            </details>
+        </section>
+        <section>
+            <h2>Nos de seu feedback</h2>
+            <form>
+                <fieldset>
+                    <legend>Me de suas Informações</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome"><br>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email"><br>
+                    <label for="comentarios">comentarios:</label><br>
+                    <textarea name="comentarios" id="comentarios" rows="4" cols="50"
+                        placeholder="Digite seu comentario:"></textarea><br>
+                        <button onclick="alert('FEEDBACK ENVIADO')">Envie o feedback</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="paragrafo-footer">&copy; Esse site esta ptotegido por direitos autorais, qualquer tentativa de copia sera respondida com faca no bucho</p>
+        <p class="paragrafo-footer">Mais testes <a href="sevai.html" target="_blank" >clique aqui</a></p>
+    </footer>
+
+</body>
+
+</html>
